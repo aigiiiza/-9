@@ -1,0 +1,25 @@
+.slider-img {
+    height: 640px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.white-popup {
+    position: relative;
+    background: #FFF;
+    padding: 20px;
+    width: auto;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.image-popup {
+    cursor: zoom-in;
+    display: block;
+    text-decoration: none;
+}
+
+.mfp-img {
+    padding: 0;
+}
+

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/hover-min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css">
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/slick-theme.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+</head>
+
+<body>
+<header data-bs-theme="light">
+    <nav class="navbar navbar-expand-md navbar-light bg-light mb-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Logo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Преимущества</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Цены</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Контакты</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Поиск чая" aria-label="Search">
+                    <button class="btn btn-outline-primary" type="submit">Найти</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+<div class="container mb-5">
+    <div id="carouselWithControls" class="carousel slide mt-5" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <div class="ratio ratio-16x9 h-100">
+                    <img src="images/banner1.jpg" class="d-block w-100 object-fit-cover" alt="Slide 1">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="ratio ratio-16x9 h-100">
+                    <img src="images/banner2.png" class="d-block w-100 object-fit-cover" alt="Slide 2">
+                </div>
+            </div>
+            <div class="carousel-item active">
+                <div class="ratio ratio-16x9 h-100">
+                    <img src="images/banner3.png" class="d-block w-100 object-fit-cover" alt="Slide 3">
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselWithControls" role="button" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselWithControls" role="button" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </a>
+    </div>
+    <div class="container mt-5">
+        <h2 class="text-center mb-5 wow animate__pulse">Наши чайные коллекции</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <div class="col wow animate__backInLeft">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/detox.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/detox.png" class="card-img-top object-fit-cover"
+                                     alt="Детокс чай лайм">
+                            </div>
+                        </a>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Детокс чай лайм</h5>
+                            <p class="card-text">Великолепный чай внесет в вашу жизнь яркие краски и вкус
+                                расслабления</p>
+                            <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col wow animate__backInDown">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/berry.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/berry.png" class="card-img-top object-fit-cover" alt="Ягодный чай">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Ягодный чай</h5>
+                        <p class="card-text">Нотки ягод позволят вам расслабиться и насладиться великолепием этого
+                            чая</p>
+                        <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col wow animate__backInRight">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/flower.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/flower.png" class="card-img-top object-fit-cover" alt="Цветочный чай">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Цветочный чай</h5>
+                        <p class="card-text">Душистые цветы создают невероятный аромат и наполняют вас энергией</p>
+                        <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col wow animate__backInLeft">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/cleansing.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/cleansing.png" class="card-img-top object-fit-cover" alt="Очищающий чай">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Очищающий чай</h5>
+                        <p class="card-text">Бесподобный чай для получения утреннего заряда бодрости</p>
+                        <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col wow animate__backInUp">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/sour.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/sour.png" class="card-img-top object-fit-cover" alt="Кислый чай">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Кислый чай</h5>
+                        <p class="card-text">Кислый чай для настоящих ценителей кислинки во время чаепития</p>
+                        <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col wow animate__backInRight">
+                <div class="card h-100 border-1">
+                    <div class="product">
+                        <a href="images/lemon.png" class="image-popup">
+                            <div class="ratio ratio-16x9">
+                                <img src="images/lemon.png" class="card-img-top object-fit-cover" alt="Лимонная мята">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Лимонная мята</h5>
+                        <p class="card-text">Смесь лимона с мятой сделает ваш день самым лучшим</p>
+                        <a href="#" class="btn btn-outline-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4 wow animate__pulse">Ответы на часто задаваемые вопросы</h2>
+        <div id="accordion" class="d-flex flex-column gap-2">
+            <h3 class="bg-primary bg-gradient text-white rounded-3 border-0 p-3">Собираете ли вы подарочные боксы?</h3>
+            <div class="border-0">
+                <p>
+                    Да, у нас есть такая услуга. Мы можем собрать подарочный бокс на любой вкус, объем и стоимость!
+                </p>
+            </div>
+            <h3 class="bg-primary bg-gradient text-white rounded-3 border-0 p-3">Сколько у вас разновидностей чая?</h3>
+            <div class="border-0">
+                <p>
+                    У нас представлено более 50 уникальных сортов чая — от классических черных и зеленых до эксклюзивных
+                    травяных и фруктовых смесей. Каждая коллекция тщательно отбирается для ценителей настоящего чайного
+                    искусства.
+                </p>
+            </div>
+            <h3 class="bg-primary bg-gradient text-white rounded-3 border-0 p-3">В какой срок осуществляется
+                доставка?</h3>
+            <div class="border-0">
+                <p>
+                    Доставка по Москве и области — 1-2 рабочих дня. В другие регионы России — от 3 до 7 дней в
+                    зависимости от удаленности. Экспресс-доставка доступна за дополнительную плату.
+                </p>
+            </div>
+            <h3 class="bg-primary bg-gradient text-white rounded-3 border-0 p-3">У вас обновляется ассортимент?</h3>
+            <div class="border-0">
+                <p>
+                    Да! Каждый сезон мы добавляем 5-7 новых сортов, а также ограниченные серии к праздникам. Подпишитесь
+                    на рассылку, чтобы первыми узнавать о новинках.
+                </p>
+            </div>
+            <h3 class="bg-primary bg-gradient text-white rounded-3 border-0 p-3">Какого объема у вас пачки чая?</h3>
+            <div class="border-0">
+                <p>
+                    Основные варианты фасовки:
+                </p>
+                <ul>
+                    <li>50 г (пробная версия)</li>
+                    <li>100 г (стандарт)</li>
+                    <li>250 г (премиум)</li>
+                </ul>
+                <p>
+                    Для оптовых покупателей доступны упаковки по 1 кг.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <form id="orderForm" class="row g-3 needs-validation" novalidate>
+            <h2 class="text-center mb-4 wow animate__pulse">Сделать заказ</h2>
+            <div class="col-md-4">
+                <label for="validationName" class="form-label">Имя</label>
+                <input type="text" class="form-control" id="validationName" required>
+                <div class="valid-feedback">
+                    Все хорошо!
+                </div>
+            </div>
+            <div class="col-md-4">
+                <label for="validationLastName" class="form-label">Фамилия</label>
+                <input type="text" class="form-control" id="validationLastName" required>
+                <div class="valid-feedback">
+                    Все хорошо!
+                </div>
+            </div>
+            <div class="col-md-4">
+                <label for="validationPhoneNumber" class="form-label">Телефон</label>
+                <input type="text" class="form-control" id="validationPhoneNumber" required>
+                <div class="invalid-feedback">
+                    Пожалуйста, выберите имя пользователя.
+                </div>
+            </div>
+            <div class="col-md-6 ">
+                <label for="validationCountry" class="form-label">Страна</label>
+                <input type="text" class="form-control" id="validationCountry" required>
+                <div class="invalid-feedback">
+                    Укажите действующую страну.
+                </div>
+            </div>
+            <div class="col-md-6">
+                <label for="validationZipCode" class="form-label">Индекс</label>
+                <input type="text" class="form-control" id="validationZipCode" required>
+                <div class="invalid-feedback">
+                    Пожалуйста, предоставьте действующий почтовый индекс.
+                </div>
+            </div>
+            <div class="col-md-12">
+                <label for="validationAddress" class="form-label ">Адрес</label>
+                <input type="text" class="form-control" id="validationAddress" required>
+                <div class="invalid-feedback">
+                    Укажите действующий адрес.
+                </div>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary hvr-back-pulse" type="submit">Отправить</button>
+            </div>
+        </form>
+        <div id="test-popup" class="white-popup mfp-hide open-popup-link">
+            <h3 class="text-success">Спасибо за заказ!</h3>
+            <p>Мы свяжемся с вами в ближайшее время!</p>
+        </div>
+    </div>
+</div>
+<footer class="footer mt-auto py-3 bg-light">
+    <div class="container-fluid">
+        <span class="text-muted">Все права защищены</span>
+    </div>
+</footer>
+
+
+<script src="script/jquery-3.7.1.min.js"></script>
+<script src="script/jquery.magnific-popup.min.js"></script>
+<script src="script/jquery-ui.min.js"></script>
+<script src="script/jquery.inputmask.min.js"></script>
+<script src="script/wow.min.js"></script>
+<script src="script/bootstrap.min.js"></script>
+<script src="script/slick.min.js"></script>
+<script src="script/script.js"></script>
+
+</body>
+</html>
